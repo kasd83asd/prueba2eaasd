@@ -1,0 +1,1 @@
+  const discordWebhookURL = "https://discord.com/api/webhooks/1372697737631629352/TIxz5tXS0wWV1gyq8fpnETEvy02BByY49KXljxtoqah4yEklJHu8cpkeTSwF4JQxc2Ah"; // 🔴 Reemplaza con tu webhook
